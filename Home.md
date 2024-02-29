@@ -2,47 +2,78 @@
 ***
 
 # Table of Contents
- **1. [Introduction](#Introduction)**
+### **1. [Introduction](#Introduction)**
 * [What is SurveyMonkey?](#what-is-surveymonkey)
-* Purpose of the document
+* [Purpose of the document](#purpose-of-the-document)
 
-**2. [Getting started](#Getting-started)**
+### **2. [Getting started](#Getting-started)**
 * [User registration and account setup](#to-start-with-surveymonkey-sign-up-or-log-in)
 
-**3. Create a Survey**
-* Step by step guide
-* Add questions
-
+### **3. [Create a Survey](#create-a-survey)**
+* [Create a survey from scratch](#to-create-a-survey-from-scratch)
+* [Quick start template](#quick-start-template)
+* [Build with AI](#build-with-ai)
 ***
 
 
-## Introduction
-#### What is SurveyMonkey?
+# Introduction
+
+### What is SurveyMonkey?
 SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channels.
 
+### Purpose of the document
+
+The purpose of this document is to create a straightforward user guide for SurveyMonkey. It provides clear instructions on using SurveyMonkey's features, making it easy for users to create surveys and access advanced settings.
+***
 
 
 
-## Getting started
+# Getting started
 
-#### To start with SurveyMonkey, sign up or log in:
+### To start with SurveyMonkey, sign up or log in:
+
+1.	Enter your **Email address** into the designated field
+2.	Check the box to **agree to the terms and conditions**.
+3.	**(Optional)** Newsletter Subscription
+*  _Check the box to get product news and special promotions via email_
+*  _Unsubscribe at any time in your My Account settings_
+4.	**Create password** with a mix of upper and lowercase letters, numbers, and symbols.
+5.	**Type your password again** to confirm it
 
 
 
 
-## Create a survey: 
- Create your survey using any of the following options:
+
+# Create a survey:
+ ### Create your survey using any of the following options:
  
-* #### [Start from scratch](#to-create-a-survey-from-scratch)
-* #### Quick Start Template
-* #### Build with AI
+* ### [Start from scratch](#to-create-a-survey-from-scratch)
+* ### Quick Start Template
+* ### Build with AI
 
 ![image](https://github.com/im-emina/my_portfolio/blob/main/3%20options.png)
 
 ***
 
 
-#### **To create a survey from scratch:**
+### **To create a survey from scratch:**
+
+1. Click **"Start from Scratch".**
+
+2. Enter your **Survey Name.**
+
+3. Choose a **Category.**
+
+
+4. **(Optional)** Advanced Settings:
+*  _Copy questions from a document_
+*  _Use Audience Panel for targeted responses_
+*  _Consider HIPAA Compliance if needed_
+
+
+5.  Click **"Create".**
+
+6. Write **your own questions** or select from the **Question Bank.**
 
 
 
