@@ -1,4 +1,7 @@
-## # Table of Contents
+
+***
+
+# Table of Contents
  **1. [Introduction](#Introduction)**
 * [What is FRONTLEAD?](#what-is-frontlead)
 * Purpose of the document
@@ -14,6 +17,9 @@
 **4. Create a Survey**
 * Step by step guide
 * Add questions
+
+***
+
 
 ## Introduction
 #### What is FRONTLEAD?
