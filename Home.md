@@ -3,11 +3,11 @@
 
 # Table of Contents
  **1. [Introduction](#Introduction)**
-* [What is FRONTLEAD?](#what-is-frontlead)
+* [What is SurveyMonkey?](#what-is-surveymonkey)
 * Purpose of the document
 
 **2. [Getting started](#Getting-started)**
-* [User registration and account setup](#to-start-with-frontlead-sign-up-or-log-in)
+* [User registration and account setup](#to-start-with-surveymonkey-sign-up-or-log-in)
 
 **3. Create a Survey**
 * Step by step guide
@@ -17,27 +17,31 @@
 
 
 ## Introduction
-#### What is FRONTLEAD?
-FRONTLEAD is an online software designed to create forms, marketing-funnels, surveys, personal analysis, tests, and questionnaires.                            
-Users can easily automate responses, analyze data automatically, and personalize interactions for an engaging experience.
+#### What is SurveyMonkey?
+SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channels.
 
 
 
 
 ## Getting started
 
-#### To start with FRONTLEAD, sign up or log in:
+#### To start with SurveyMonkey, sign up or log in:
 
-1. Visit https://app.frontlead.io/register
-1. Fill in your name, email, and work email.
-1. Create a password with at least 8 characters, including 1 uppercase letter and 1 number.
-1. Confirm your password.
-1. Select your currency: Euro or USD.
-1. Click "START NOW".
-1. Verify your email by clicking the link sent to your inbox. If you don't see it within 5 minutes, check your spam or [contact support](mailto:xsarax95@gmail.com) .
+
+
 
 ## Create a survey: 
- 1. Create a project 
+ Create your survey using any of the following options:
+ 
+* #### [Start from scratch](#to-create-a-survey-from-scratch)
+* #### Quick Start Template
+* #### Build with AI
+
+***
+
+
+#### **To create a survey from scratch:**
+
 
 
 
