@@ -21,7 +21,6 @@
 FRONTLEAD is an online software designed to create forms, marketing-funnels, surveys, personal analysis, tests, and questionnaires.                            
 Users can easily automate responses, analyze data automatically, and personalize interactions for an engaging experience.
 
-![image](https://github.com/im-emina/my_portfolio/blob/main/frontlead_intro.jpg)
 
 
 
@@ -39,7 +38,7 @@ Users can easily automate responses, analyze data automatically, and personalize
 
 ## Create a survey: 
  1. Create a project 
-![image](https://github.com/im-emina/my_portfolio/blob/main/Step1.png)
+
 
 
 
