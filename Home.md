@@ -77,11 +77,16 @@ Otherwise, follow these steps to **create one:**
 
 6. Write **your own questions** or select from the **Question Bank.**
 
+***
+
+
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=xDJaKmF0IJs">
+         <img src="https://github.com/im-emina/my_portfolio/blob/main/create%20a%20survey_yt.png" style="width:100%;">
       </a>
 </div>
+
+***
 
 
 
