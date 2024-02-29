@@ -37,6 +37,8 @@ SurveyMonkey enables you to design and customize surveys according to your requi
 * #### Quick Start Template
 * #### Build with AI
 
+![image](https://github.com/im-emina/my_portfolio/blob/main/3%20options.png)
+
 ***
 
 
