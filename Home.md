@@ -39,6 +39,7 @@ Users can easily automate responses, analyze data automatically, and personalize
 
 ## Create a survey: 
  1. Create a project 
+![image](https://github.com/im-emina/my_portfolio/blob/main/Step1.png)
 
 
 
