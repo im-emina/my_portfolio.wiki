@@ -9,12 +9,7 @@
 **2. [Getting started](#Getting-started)**
 * [User registration and account setup](#to-start-with-frontlead-sign-up-or-log-in)
 
-**3. User interface overview**
-* Dashboard layout and features
-* Navigation guide
-* Customization options
-
-**4. Create a Survey**
+**3. Create a Survey**
 * Step by step guide
 * Add questions
 
@@ -25,6 +20,8 @@
 #### What is FRONTLEAD?
 FRONTLEAD is an online software designed to create forms, marketing-funnels, surveys, personal analysis, tests, and questionnaires.                            
 Users can easily automate responses, analyze data automatically, and personalize interactions for an engaging experience.
+
+![image](https://github.com/im-emina/my_portfolio/blob/main/frontlead_intro.jpg)
 
 
 
@@ -40,4 +37,8 @@ Users can easily automate responses, analyze data automatically, and personalize
 1. Click "START NOW".
 1. Verify your email by clicking the link sent to your inbox. If you don't see it within 5 minutes, check your spam or [contact support](mailto:xsarax95@gmail.com) .
 
-## User Interface Overview
+## Create a survey: 
+ 1. Create a project 
+
+
+
