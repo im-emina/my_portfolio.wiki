@@ -30,7 +30,9 @@ The purpose of this document is to create a straightforward user guide for Surve
 
 # Getting started
 
-### To start with SurveyMonkey, sign up or log in:
+To start using SurveyMonkey, you need to **create an account.**                
+If you already have a SurveyMonkey account, you can proceed to **log in.** 
+Otherwise, follow these steps to **create one:**
 
 1.	Enter your **Email address** into the designated field
 2.	Check the box to **agree to the terms and conditions**.
@@ -38,7 +40,7 @@ The purpose of this document is to create a straightforward user guide for Surve
 *  _Check the box to get product news and special promotions via email_
 *  _Unsubscribe at any time in your My Account settings_
 4.	**Create password** with a mix of upper and lowercase letters, numbers, and symbols.
-5.	**Type your password again** to confirm it
+5.	**Type your password again** to confirm it.
 
 
 
