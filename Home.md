@@ -11,7 +11,7 @@
 
 ### **3. [Create a Survey](#create-a-survey)**
 * [Create a survey from scratch](#to-create-a-survey-from-scratch)
-* [Quick start template](#quick-start-template)
+* [Quick start template](#quick-start-template-1)
 * [Build with AI](#build-with-ai-1)
 ***
 
@@ -55,7 +55,7 @@ Otherwise, follow these steps to **create one:**
  ### Create your survey using any of the following options:
  
 * #### [Start from scratch](#to-create-a-survey-from-scratch)
-* #### Quick Start Template
+* #### [Quick Start Template](#quick-start-template-1)
 * #### [Build with AI](#build-with-ai-1)
 
 ![image](https://github.com/im-emina/my_portfolio/blob/main/3%20options.png)
@@ -102,6 +102,8 @@ Craft every question and detail according to your project's needs, without using
 
 Select templates with pre-made questions that align with your project goals. Customize the survey and questions to suit your needs.
 
+**To create a survey with a template:**
+
 1. Click on **Create Survey** located in the upper-right corner of your account.
 1. Next, select **Start** from template.
 1. **Choose a category** from the dropdown menu to browse available templates or search templates by keyword.
@@ -109,6 +111,7 @@ Select templates with pre-made questions that align with your project goals. Cus
 1. Click **Use this template** once you find a suitable template.
 1. **Customize your survey** with options to add, edit, or delete questions, and adjust its appearance before sending it to survey takers.
 
+***
 
 
 
@@ -119,11 +122,13 @@ Select templates with pre-made questions that align with your project goals. Cus
 
 This tool, powered by OpenAI's AI, builds a survey based on a short prompt you provide.
 
+**To build a survey with AI:**
+
 1. Click **Create Survey.**
 1. **Enter** a question or message. You can use our examples as a guide, or write your own from scratch.
 1. Click the **paper airplane icon.**
 1. Click **Create Survey.**
-1. **Preview** your survey. If you're satisfied, click **"Use Survey"** to customize it further. Otherwise, you can try another prompt or start over with a different method of creating your survey.
+1. **Preview** your survey. If you're satisfied, click **Use Survey** to customize it further. Otherwise, you can try another prompt or start over with a different method of creating your survey.
 
 > [!NOTE]  
 Avoid putting sensitive info in your prompt.
