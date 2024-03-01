@@ -82,7 +82,7 @@ Otherwise, follow these steps to **create one:**
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=xDJaKmF0IJs">
-         <img src="https://github.com/im-emina/my_portfolio/blob/main/create%20a%20survey1.png" style="width:100%;">
+         <img src="https://github.com/im-emina/my_portfolio/blob/main/new_survey.png" style="width:100%;">
       </a>
 </div>
 
