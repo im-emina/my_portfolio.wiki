@@ -49,9 +49,9 @@ Otherwise, follow these steps to **create one:**
 # Create a survey:
  ### Create your survey using any of the following options:
  
-* ### [Start from scratch](#to-create-a-survey-from-scratch)
-* ### Quick Start Template
-* ### Build with AI
+* #### [Start from scratch](#to-create-a-survey-from-scratch)
+* #### Quick Start Template
+* #### Build with AI
 
 ![image](https://github.com/im-emina/my_portfolio/blob/main/3%20options.png)
 
