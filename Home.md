@@ -69,7 +69,7 @@ Craft every question and detail according to your project's needs, without using
 
 **To create a survey from scratch:**
 
-1. Click **"Start from Scratch".**
+1. Click **Start from Scratch.**
 
 2. Enter your **Survey Name.**
 
@@ -82,7 +82,7 @@ Craft every question and detail according to your project's needs, without using
 *  _Consider HIPAA Compliance if needed_
 
 
-5.  Click **"Create".**
+5.  Click **Create.**
 
 6. Write **your own questions** or select from the **Question Bank.**
 
@@ -104,7 +104,7 @@ Select templates with pre-made questions that align with your project goals. Cus
 
 **To create a survey with a template:**
 
-1. Click on **Create Survey** located in the upper-right corner of your account.
+1. Click **Create Survey** located in the upper-right corner of your account.
 1. Next, select **Start** from template.
 1. **Choose a category** from the dropdown menu to browse available templates or search templates by keyword.
 1. **Click on a template** to see an overview of the survey.
