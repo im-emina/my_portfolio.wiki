@@ -7,7 +7,7 @@
 * [Purpose of the document](#purpose-of-the-document)
 
 ### **2. [Getting started](#Getting-started)**
-* [User registration and account setup](#to-start-with-surveymonkey-sign-up-or-log-in)
+* [Create an acccount](#to-start-with-surveymonkey-sign-up-or-log-in)
 
 ### **3. [Create a Survey](#create-a-survey)**
 * [Create a survey from scratch](#to-create-a-survey-from-scratch)
