@@ -7,7 +7,7 @@
 * [Purpose of the document](#purpose-of-the-document)
 
 ### **2. [Getting started](#Getting-started)**
-* [Create an acccount](#to-start-with-surveymonkey-sign-up-or-log-in)
+* [Create an acccount](#to-start-using-surveymonkey-you-need-to-create-an-account)
 
 ### **3. [Create a Survey](#create-a-survey)**
 * [Create a survey from scratch](#to-create-a-survey-from-scratch)
@@ -35,7 +35,7 @@ The purpose of this document is to create a straightforward user guide for Surve
 
 # Getting started
 
-To start using SurveyMonkey, you need to **create an account.**                
+#### To start using SurveyMonkey, you need to **create an account.**                
 If you already have a SurveyMonkey account, you can proceed to **log in.** 
 Otherwise, follow these steps to **create one:**
 
@@ -63,7 +63,11 @@ Otherwise, follow these steps to **create one:**
 ***
 
 
-### **To create a survey from scratch:**
+###  Start from scratch
+
+Craft every question and detail according to your project's needs, without using pre-made templates or questions.
+
+**To create a survey from scratch:**
 
 1. Click **"Start from Scratch".**
 
@@ -94,11 +98,26 @@ Otherwise, follow these steps to **create one:**
 
 ***
 
+### Quick start template
+
+Select templates with pre-made questions that align with your project goals. Customize the survey and questions to suit your needs.
+
+1. Click on **Create Survey** located in the upper-right corner of your account.
+1. Next, select **Start** from template.
+1. **Choose a category** from the dropdown menu to browse available templates or search templates by keyword.
+1. **Click on a template** to see an overview of the survey.
+1. Click **Use this template** once you find a suitable template.
+1. **Customize your survey** with options to add, edit, or delete questions, and adjust its appearance before sending it to survey takers.
+
+
+
+
+
+
+
 ### Build with AI
 
 This tool, powered by OpenAI's AI, builds a survey based on a short prompt you provide.
-
-#### How to use it:
 
 1. Click **Create Survey.**
 1. **Enter** a question or message. You can use our examples as a guide, or write your own from scratch.
