@@ -19,7 +19,12 @@
 # Introduction
 
 ### What is SurveyMonkey?
-SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channels.
+SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channel.
+
+![image](https://github.com/im-emina/my_portfolio/blob/main/canva%20intro.png)
+
+
+
 
 ### Purpose of the document
 
