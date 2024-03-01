@@ -56,7 +56,7 @@ Otherwise, follow these steps to **create one:**
  
 * #### [Start from scratch](#to-create-a-survey-from-scratch)
 * #### Quick Start Template
-* #### Build with AI
+* #### [Build with AI](#build-with-ai-1)
 
 ![image](https://github.com/im-emina/my_portfolio/blob/main/3%20options.png)
 
@@ -93,6 +93,22 @@ Otherwise, follow these steps to **create one:**
 
 
 ***
+
+### Build with AI
+
+This tool, powered by OpenAI's AI, builds a survey based on a short prompt you provide.
+
+#### How to use it:
+
+1. Click **Create Survey.**
+1. **Enter** a question or message. You can use our examples as a guide, or write your own from scratch.
+1. Click the **paper airplane icon.**
+1. Click **Create Survey.**
+1. **Preview** your survey. If you're satisfied, click **"Use Survey"** to customize it further. Otherwise, you can try another prompt or start over with a different method of creating your survey.
+
+> [!NOTE]  
+Avoid putting sensitive info in your prompt.
+Using this tool means extra terms apply. See our **Service-Specific Terms** for details. Click **Learn more** to set up the tool and see what data is shared with OpenAI.
 
 
 
