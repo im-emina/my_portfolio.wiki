@@ -10,7 +10,7 @@
 * [Create an acccount](#to-start-using-surveymonkey-you-need-to-create-an-account)
 
 ### **3. [Create a Survey](#create-a-survey)**
-* [Create a survey from scratch](#to-create-a-survey-from-scratch)
+* [Start from scratch](#start-from-scratch-1)
 * [Quick start template](#quick-start-template-1)
 * [Build with AI](#build-with-ai-1)
 ***
@@ -54,7 +54,7 @@ Otherwise, follow these steps to **create one:**
 # Create a survey:
  ### Create your survey using any of the following options:
  
-* #### [Start from scratch](#to-create-a-survey-from-scratch)
+* #### [Start from scratch](#start-from-scratch-1)
 * #### [Quick Start Template](#quick-start-template-1)
 * #### [Build with AI](#build-with-ai-1)
 
