@@ -12,7 +12,7 @@
 ### **3. [Create a Survey](#create-a-survey)**
 * [Create a survey from scratch](#to-create-a-survey-from-scratch)
 * [Quick start template](#quick-start-template)
-* [Build with AI](#build-with-ai)
+* [Build with AI](#build-with-ai-1)
 ***
 
 
