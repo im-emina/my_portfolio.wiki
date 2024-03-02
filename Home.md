@@ -19,16 +19,16 @@
 *  [Build with AI](#build-with-ai-1) 
 
 
-### **[4. FAQ](#faq)**
+### 4. **[FAQ](#faq)**
 
 * **[Share Surveys](#survey-sharing)**
 
-*   [How can I share my survey in SurveyMonkey?](#how-can-i-share-my-survey-in-surveymonkey)
+  *   [How can I share my survey in SurveyMonkey?](#how-can-i-share-my-survey-in-surveymonkey)
 
-* **Manage Surveys**
+* **[Manage Surveys](#manage-surveys)**
 
-*  How can I close a survey to stop response collection?
-5. **What's new?**
+  *  [How can I close a survey to stop response collection?](#how-can-i-close-a-survey-to-stop-response-collection)
+### 5. **[What's new?](#whats-new)**
 
 ***
 
@@ -197,7 +197,7 @@ You have the option to edit this message on our desktop site.
 
 # What's new?
 
-> Feb 2, 2024
+> Jan 2, 2024
 
 Get ready for an upgraded survey experience! We're thrilled to introduce smileys as weighted choices in our rating scale questions, alongside traditional numbers.
 
@@ -217,7 +217,22 @@ Get ready for an upgraded survey experience! We're thrilled to introduce smileys
 
 `Upgrade now and make your surveys stand out with smileys!`
 
+> Feb 12, 2024
 
+Exciting news! We've been hard at work enhancing your SurveyMonkey experience. Here's what's new:
+
+**Timer Addition:**
+
+Introducing the Timer feature! Now, you can set specific times for survey launches and reminders, ensuring your surveys reach respondents at the perfect moment.
+Say goodbye to guesswork and hello to precise scheduling with SurveyMonkey's Timer.
+
+> FEB 15, 2024
+
+**Version 1.72**
+
+**Bug Fixes:**
+
+Fixed a crash that occurred during adding a new survey. We apologize for any inconvenience this may have caused and appreciate your patience.
 
 
 
