@@ -19,13 +19,11 @@
 *  [Build with AI](#build-with-ai-1) 
 
 
-### **4. FAQ**
+### **[4. FAQ](#faq)**
 
-* **Survey Distribution**
+* **[Survey Sharing](#survey-sharing)**
 
-*   How can I distribute my survey in SurveyMonkey?
-
-*  What are the options for distributing surveys to respondents?
+*   [How can I share my survey in SurveyMonkey?](#how-can-i-share-my-survey-in-surveymonkey)
 
 * **Survey Analysis**
 
@@ -154,9 +152,9 @@ Using this tool means extra terms apply. See our **Service-Specific Terms** for 
 
 # FAQ
 
-### Survey Distribution
+### Survey Sharing
 
-**How can I distribute my survey in SurveyMonkey?** 
+#### **How can I share my survey in SurveyMonkey?** 
 
 > [!IMPORTANT]   
 The **Teams feature** for sharing surveys is accessible to specific customers subscribed to particular team plans.
