@@ -21,13 +21,14 @@
 
 ### **[4. FAQ](#faq)**
 
-* **[Survey Sharing](#survey-sharing)**
+* **[Share Surveys](#survey-sharing)**
 
 *   [How can I share my survey in SurveyMonkey?](#how-can-i-share-my-survey-in-surveymonkey)
 
-* **Survey Analysis**
+* **Manage Surveys**
 
-*  How can I analyze the data collected from my survey responses?
+*  How can I close a survey to stop response collection?
+5. **What's new?**
 
 ***
 
@@ -57,11 +58,13 @@ Otherwise, follow these steps to **create one:**
 
 1.	Enter your **Email address** into the designated field
 2.	Check the box to **agree to the terms and conditions**.
-3.	**(Optional)** Newsletter Subscription
-*  _Check the box to get product news and special promotions via email_
-*  _Unsubscribe at any time in your My Account settings_
+3.	**(Optional)** Newsletter Subscription:
+
+    *  Check the box to get product news and special promotions via email
+    *  Unsubscribe at any time in your My Account settings
 4.	**Create password** with a mix of upper and lowercase letters, numbers, and symbols.
 5.	**Type your password again** to confirm it.
+***
 
 
 
@@ -93,9 +96,9 @@ Craft every question and detail according to your project's needs, without using
 
 
 4. **(Optional)** Advanced Settings:
-*  _Copy questions from a document_
-*  _Use Audience Panel for targeted responses_
-*  _Consider HIPAA Compliance if needed_
+     *  Copy questions from a document
+     *  Use Audience Panel for targeted responses
+     *  Consider HIPAA Compliance if needed
 
 
 5.  Click **Create.**
@@ -149,10 +152,11 @@ This tool, powered by OpenAI's AI, builds a survey based on a short prompt you p
 > [!NOTE]  
 Avoid putting sensitive info in your prompt.
 Using this tool means extra terms apply. See our **Service-Specific Terms** for details. Click **Learn more** to set up the tool and see what data is shared with OpenAI.
+***
 
 # FAQ
 
-### Survey Sharing
+### Share Surveys
 
 #### **How can I share my survey in SurveyMonkey?** 
 
@@ -168,6 +172,52 @@ To share your survey effectively in SurveyMonkey, you have several options:
 * **Share with Your Entire Team**
 
 * **Reshare Surveys**
+***
+
+### **Manage Surveys**
+
+#### How can I close a survey to stop response collection?
+
+To stop getting responses, close all collectors on the survey. If any collectors are still open, the survey stays open.
+
+To close collectors: 
+
+1. Tap the **Surveys icon.**
+1. **Select** the survey you want to view.
+1. On the Summary page, change the **survey status:**
+   *  If there is only one collector, tap the toggle next to **Survey Status** to close it.
+   *  If there are multiple collectors, tap **Status: Open** and then toggle the collector(s) you want to close.
+
+If someone tries to take the survey through a closed collector, they will see a message indicating that the survey is closed. You have the option to edit this message on our desktop site.
+
+> [!TIP]
+If someone tries to take the survey through a closed collector, they will see a message indicating that the survey is closed. 
+You have the option to edit this message on our desktop site.
+***
+
+# What's new?
+
+> Feb 2, 2024
+
+Get ready for an upgraded survey experience! We're thrilled to introduce smileys as weighted choices in our rating scale questions, alongside traditional numbers.
+
+
+:smile: **Smileys for Emotive Feedback:**
+* Express opinions with smileys, making feedback fun and engaging.
+* Offer respondents a fresh way to share their feelings and thoughts.
+
+:computer: **Easy Integration:**
+* Simply select smileys when designing rating scale questions.
+* Customize to match your survey's style and tone effortlessly.
+
+
+:chart_with_upwards_trend: **Boosted Engagement:**
+* Smileys make surveys more interactive and enjoyable.
+* Get richer, more accurate feedback with emotive choices.
+
+`Upgrade now and make your surveys stand out with smileys!`
+
+
 
 
 
