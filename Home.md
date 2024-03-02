@@ -2,17 +2,35 @@
 ***
 
 # Table of Contents
-### **1. [Introduction](#Introduction)**
-* [What is SurveyMonkey?](#what-is-surveymonkey)
-* [Purpose of the document](#purpose-of-the-document)
+### **1. [Introduction](#Introduction)**  
+*  [What is SurveyMonkey?](#what-is-surveymonkey) 
 
-### **2. [Getting started](#Getting-started)**
-* [Create an acccount](#to-start-using-surveymonkey-you-need-to-create-an-account)
+* [Purpose of the document](#purpose-of-the-document) 
 
-### **3. [Create a Survey](#create-a-survey)**
-* [Start from scratch](#start-from-scratch-1)
-* [Quick start template](#quick-start-template-1)
-* [Build with AI](#build-with-ai-1)
+### **2. [Getting started](#Getting-started)** 
+*  [Create an acccount](#to-start-using-surveymonkey-you-need-to-create-an-account) 
+
+### **3. [Create a Survey](#create-a-survey)** 
+
+*  [Start from scratch](#start-from-scratch-1) 
+
+* [Quick start template](#quick-start-template-1) 
+
+*  [Build with AI](#build-with-ai-1) 
+
+
+### **4. FAQ**
+
+* **Survey Distribution**
+
+*   How can I distribute my survey in SurveyMonkey?
+
+*  What are the options for distributing surveys to respondents?
+
+* **Survey Analysis**
+
+*  How can I analyze the data collected from my survey responses?
+
 ***
 
 
@@ -133,6 +151,26 @@ This tool, powered by OpenAI's AI, builds a survey based on a short prompt you p
 > [!NOTE]  
 Avoid putting sensitive info in your prompt.
 Using this tool means extra terms apply. See our **Service-Specific Terms** for details. Click **Learn more** to set up the tool and see what data is shared with OpenAI.
+
+# FAQ
+
+### Survey Distribution
+
+**How can I distribute my survey in SurveyMonkey?** 
+
+> [!IMPORTANT]   
+The **Teams feature** for sharing surveys is accessible to specific customers subscribed to particular team plans.
+
+To share your survey effectively in SurveyMonkey, you have several options: 
+
+* **Share a Single Survey**
+
+*  **Multiple Surveys**
+
+* **Share with Your Entire Team**
+
+* **Reshare Surveys**
+
 
 
 
