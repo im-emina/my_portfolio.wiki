@@ -216,6 +216,7 @@ Get ready for an upgraded survey experience! We're thrilled to introduce smileys
 * Get richer, more accurate feedback with emotive choices.
 
 Upgrade now and make your surveys stand out with smileys
+***
 
 > Feb 12, 2024
 
@@ -226,7 +227,9 @@ Exciting news! We've been hard at work enhancing your SurveyMonkey experience. H
 Introducing the Timer feature! Now, you can set specific times for survey launches and reminders, ensuring your surveys reach respondents at the perfect moment.
 Say goodbye to guesswork and hello to precise scheduling with SurveyMonkey's Timer.
 
-<img src="https://github.com/im-emina/my_portfolio/blob/main/timer_survey%20(2).gif" width="450" height="300"/>
+<img src="https://github.com/im-emina/my_portfolio/blob/main/timer%20laptop.gif" width="450" height="300"/>
+
+***
 
 > FEB 15, 2024
 
@@ -235,6 +238,7 @@ Say goodbye to guesswork and hello to precise scheduling with SurveyMonkey's Tim
 **Bug Fixes:**
 
 Fixed a crash that occurred during adding a new survey. We apologize for any inconvenience this may have caused and appreciate your patience.
+***
 
 
 
