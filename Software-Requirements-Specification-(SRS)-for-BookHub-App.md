@@ -1,7 +1,7 @@
-⚠️ **Disclaimer** ⚠️ 
+> ⚠️ **Disclaimer** ⚠️ 
 
 
-_The content in this portfolio, including project descriptions and examples, is for demonstration purposes only. While efforts have been made to accurately represent the author's skills, please note that all showcased projects are fictional and do not represent real-world products or organizations. Any resemblance to actual projects or individuals is coincidental._
+> _The content in this portfolio, including project descriptions and examples, is for demonstration purposes only. While efforts have been made to accurately represent the author's skills, please note that all showcased projects are fictional and do not represent real-world products or organizations. Any resemblance to actual projects or individuals is coincidental._
 
 
 ## 1. Introduction
