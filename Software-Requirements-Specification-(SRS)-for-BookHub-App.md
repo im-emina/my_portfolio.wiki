@@ -3,7 +3,6 @@
 
 _The content in this portfolio, including project descriptions and examples, is for demonstration purposes only. While efforts have been made to accurately represent the author's skills, please note that all showcased projects are fictional and do not represent real-world products or organizations. Any resemblance to actual projects or individuals is coincidental._
 
-# Software Requirements Specification (SRS) for BookHub App
 
 ## 1. Introduction
 
