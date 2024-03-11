@@ -29,6 +29,7 @@
 
   *  [How can I close a survey to stop response collection?](#how-can-i-close-a-survey-to-stop-response-collection)
 ### 5. **[What's new?](#whats-new)**
+### 4. **[Change logs](#change-logs)**
 
 ***
 
@@ -239,6 +240,49 @@ Say goodbye to guesswork and hello to precise scheduling with SurveyMonkey's Tim
 
 Fixed a crash that occurred during adding a new survey. We apologize for any inconvenience this may have caused and appreciate your patience.
 ***
+
+# Change logs
+
+<table>
+  <tr>
+    <th>Version</th>
+    <th>Release Date</th>
+    <th>Changes</th>
+  </tr>
+  <tr>
+    <td>1.0.0</td>
+    <td>Jan 15, 2023</td>
+    <td>Basic survey creation and distribution<br>Added survey analytics for insights into responses</td>
+  </tr>
+  <tr>
+    <td>1.1.0</td>
+    <td>Mar 20, 2023</td>
+    <td>Introduced question branching for dynamic surveys<br>Enhanced survey sharing options with social media</td>
+  </tr>
+  <tr>
+    <td>1.2.0</td>
+    <td>Jun 10, 2023</td>
+    <td>Customizable survey themes for branding<br>Added support for multiple languages</td>
+  </tr>
+  <tr>
+    <td>1.3.0</td>
+    <td>Sep 5, 2023</td>
+    <td>AI-powered survey suggestions for better questions<br>Enhanced security features for survey data</td>
+  </tr>
+  <tr>
+    <td>1.4.0</td>
+    <td>Dec 20, 2023</td>
+    <td>Offline survey mode for remote data collection<br>Improved collaboration tools for team surveys</td>
+  </tr>
+  <tr>
+    <td>1.5.0</td>
+    <td>Feb 15, 2024</td>
+    <td>Support for embedding surveys in websites/emails<br>Improved survey performance and reliability</td>
+  </tr>
+</table>
+
+
+
 
 
 
