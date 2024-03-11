@@ -1,4 +1,6 @@
+> ⚠️ Disclaimer ⚠️
 
+> The content in this portfolio, including project descriptions and examples, is for demonstration purposes only. While efforts have been made to accurately represent the author's skills, please note that SurveyMonkey, its products, and services are not associated with the author or this portfolio. SurveyMonkey is used solely as an example to showcase skills and expertise in research and survey design. Any resemblance to actual projects or individuals is coincidental.
 ***
 
 # Table of Contents
