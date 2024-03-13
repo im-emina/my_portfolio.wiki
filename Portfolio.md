@@ -20,8 +20,10 @@
 
 *  [Build with AI](#build-with-ai-1) 
 
+### **4. Design a Survey**
+* [Question Bank]()
 
-### 4. **[FAQ](#faq)**
+### 5. **[FAQ](#faq)**
 
 * **[Share Surveys](#survey-sharing)**
 
@@ -30,8 +32,8 @@
 * **[Manage Surveys](#manage-surveys)**
 
   *  [How can I close a survey to stop response collection?](#how-can-i-close-a-survey-to-stop-response-collection)
-### 5. **[What's new?](#whats-new)**
-### 4. **[Change logs](#change-logs)**
+### 6. **[What's new?](#whats-new)**
+### 7. **[Change logs](#change-logs)**
 
 ***
 
@@ -106,7 +108,7 @@ Craft every question and detail according to your project's needs, without using
 
 5.  Click **Create.**
 
-6. Write **your own questions** or select from the **Question Bank.**
+6. Write **your own questions** or select from the **[Question Bank.]()**
 
 
 
@@ -156,6 +158,28 @@ This tool, powered by OpenAI's AI, builds a survey based on a short prompt you p
 Avoid putting sensitive info in your prompt.
 Using this tool means extra terms apply. See our **Service-Specific Terms** for details. Click **Learn more** to set up the tool and see what data is shared with OpenAI.
 ***
+
+# Design a Survey
+
+### Question Bank
+
+The Question Bank is a  resource designed to simplify the survey creation process. It offers a wide range of survey questions, certified by our team of experts. Accessible to all SurveyMonkey users, it requires only a SurveyMonkey account and a survey project to get started.
+
+#### How to Use the Question Bank:
+
+1. Access the **Design Survey** section of your survey.
+2. Click on **Question Bank** in the left sidebar.
+3. Explore **different categories** to find the right questions for your survey.
+4. Use **keywords or tags** to refine your search with Filters.
+
+#### Adding Questions:
+
+1. Open the **Question Bank** browser.
+2. **Drag and drop** the questions you like into the preview section, or simply click to add them.
+3. **Arrange** the questions in the order you want by dragging them around.
+4. Click **+ Add Questions**, once you're done selecting.
+
+
 
 # FAQ
 
