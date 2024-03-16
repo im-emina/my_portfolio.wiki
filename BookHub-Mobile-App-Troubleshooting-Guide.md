@@ -1,38 +1,38 @@
-### Table of Contents:
-- [Incorrect Book Information](#1-incorrect-book-information)
+### Content List:
 - [Unable to Purchase or Access Books](#2-unable-to-purchase-or-access-books)
 - [Notes Not Syncing Across Devices](#3-notes-not-syncing-across-devices)
 - [Accessing Premium Content Issues](#4-accessing-premium-content-issues)
-- [Limited Customization Options](#5-limited-customization-options)
+- [App Crashes Frequently](#5-app-crashes-frequently)
+- [Incorrect Book Information](#1-incorrect-book-information)
 
 ---
 
-
+### BookHub Mobile App Troubleshooting Guide (User-Friendly Solutions)
 
 ## 1. Incorrect Book Information
 
-**Problem**: The book details seem off.
+**Problem**: The book details appear incorrect.
 
 <details>
 <summary>Click here for solution</summary>
 
 **Solution**:
-- **Refresh Book Info**: Update by pulling down on the book cover.
-- **Clear Cache**: In the app settings, find "Clear Cache" and select it to refresh all book data.
-- **Report Issue**: If problems persist, use the "Report" feature to notify support for further investigation.
+- **Clear Cache**: In the app settings, select "Clear Cache" to refresh all book data.
+- **Update Book Information**: Pull down on the book cover to refresh book details.
+- **Report Issue**: Use the "Report" feature to notify support of the problem.
 </details>
 
 ## 2. Unable to Purchase or Access Books
 
-**Problem**: Can't get certain books.
+**Problem**: Unable to buy or access certain books.
 
 <details>
 <summary>Click here for solution</summary>
 
 **Solution**:
-- **Check Your Store Account**: Ensure you're logged into your store account in BookHub.
-- **Attempt Purchase Again**: If still unsuccessful, try buying the book from the store's website.
-- **Check Payment Method**: Ensure your payment method is up-to-date and compatible with the store.
+- **Check Store Account**: Log into your store account in BookHub.
+- **Review Payment Method**: Ensure your payment method is up-to-date and compatible.
+- **Attempt Purchase Again**: If unsuccessful, try purchasing from the store's website.
 </details>
 
 ## 3. Notes Not Syncing Across Devices
@@ -43,34 +43,37 @@
 <summary>Click here for solution</summary>
 
 **Solution**:
-- **Manual Sync**: Go to app settings and tap "Sync Notes" to update them.
-- **Check Internet Connection**: Ensure all devices are connected to the internet for syncing to occur.
-- **Log Out and Log In**: Sometimes logging out and back in can resolve syncing issues.
+- **Verify Internet Connection**: Check that all devices are connected to the internet for syncing.
+- **Manually Sync Notes**: Tap "Sync Notes" in app settings to update them.
+- **Log Out and Log In**: Resolve syncing issues by logging out and back in.
 </details>
 
 ## 4. Accessing Premium Content Issues
 
-**Problem**: Can't access premium content despite having a subscription.
+**Problem**: Unable to access premium content despite having a subscription.
 
 <details>
 <summary>Click here for solution</summary>
 
 **Solution**:
-- **Check Subscription Status**: Confirm your subscription is active in the app settings.
-- **Restore Purchases**: Tap "Restore Purchases" to verify your subscription status.
-- **Contact Support**: If issues persist, contact customer support for further assistance.
+- **Check Subscription Status**: Confirm your subscription is active in app settings.
+- **Restore Purchases**: Verify your subscription status by tapping "Restore Purchases".
+- **Contact Support**: Seek further assistance from customer support if issues persist.
 </details>
 
-## 5. Limited Customization Options
+## 5. App Crashes Frequently
 
-**Problem**: Unable to personalize advanced settings as desired.
+**Problem**: The app crashes frequently during use.
 
 <details>
 <summary>Click here for solution</summary>
 
 **Solution**:
-- **Provide Feedback**: Share your preferences through the app's feedback feature.
-- **Stay Updated**: We're continuously improving and may introduce more customization options in future updates.
-- **Explore Alternative Options**: Look for third-party apps or tools that may provide the customization you're looking for.
+- **Check Device Compatibility**: Ensure your device meets the minimum requirements for running the app.
+- **Restart Your Device**: Resolve app crashing issues by restarting your device.
+- **Update the App**: Install the latest version of the BookHub app.
 </details> 
+
+                                    
+
 
