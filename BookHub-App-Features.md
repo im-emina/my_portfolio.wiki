@@ -57,7 +57,7 @@
 ***
 
 > [!IMPORTANT]  
-> This portfolio includes documentation examples for both end-users and developers to showcase versatility and cater to different audiences.
+> This includes documentation examples for both end-users and developers to showcase versatility and cater to different audiences.
 > The page above is tailored for end-users, providing clear and user-friendly descriptions of the features of the BookHub app.
 > Below, you'll find documentation geared towards stakeholders or developers involved in the development process.
 
