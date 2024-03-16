@@ -43,6 +43,8 @@
 ### What is SurveyMonkey?
 SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channel.
 
+<img src="" width="450" height="300"/>
+
 ![image](https://github.com/im-emina/my_portfolio/blob/main/sm_intro.png)
 
 
