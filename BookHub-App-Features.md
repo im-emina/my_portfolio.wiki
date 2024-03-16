@@ -5,7 +5,7 @@
 # BookHub App Features
 
 ## 1. Virtual Bookshelf/Library
-- **Description**: Organize and manage your digital book collection.
+- Organize and manage your digital book collection.
 
 <details>
 <summary>Learn More</summary>
@@ -22,7 +22,7 @@
 ---
 
 ## 2. Book Clubs and Discussion Forums
-- **Description**: Connect with others and discuss your favorite books.
+-  Connect with others and discuss your favorite books.
 
 <details>
 <summary>Learn More</summary>
@@ -39,7 +39,7 @@
 ---
 
 ## 3. Personalized Book Recommendations
-- **Description**: Discover new books tailored to your interests.
+-  Discover new books tailored to your interests.
 
 <details>
 <summary>Learn More</summary>
