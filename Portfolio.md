@@ -43,9 +43,8 @@
 ### What is SurveyMonkey?
 SurveyMonkey enables you to design and customize surveys according to your requirements, and then distribute them through your chosen channel.
 
-<img src="" width="450" height="300"/>
+<img src="https://github.com/im-emina/my_portfolio/blob/main/survey_intro.gif" width="800" height="500"/>
 
-![image](https://github.com/im-emina/my_portfolio/blob/main/sm_intro.png)
 
 
 
@@ -256,7 +255,7 @@ Exciting news! We've been hard at work enhancing your SurveyMonkey experience. H
 Introducing the Timer feature! Now, you can set specific times for survey launches and reminders, ensuring your surveys reach respondents at the perfect moment.
 Say goodbye to guesswork and hello to precise scheduling with SurveyMonkey's Timer.
 
-<img src="https://github.com/im-emina/my_portfolio/blob/main/timer%20laptop.gif" width="450" height="300"/>
+
 
 ***
 
