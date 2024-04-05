@@ -216,8 +216,6 @@ To close collectors:
    *  If there is only one collector, tap the toggle next to **Survey Status** to close it.
    *  If there are multiple collectors, tap **Status: Open** and then toggle the collector(s) you want to close.
 
-If someone tries to take the survey through a closed collector, they will see a message indicating that the survey is closed. You have the option to edit this message on our desktop site.
-
 > [!TIP]
 If someone tries to take the survey through a closed collector, they will see a message indicating that the survey is closed. 
 You have the option to edit this message on our desktop site.
